@@ -1,4 +1,4 @@
-Defines a rectangle in 2D space using a `double`-typed x, y, width, and height variables.
+Defines a rectangle in 2D space using `double`-typed x, y, width, and height variables.
 
 ## Members
 #### `x` - `double`
