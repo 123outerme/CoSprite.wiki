@@ -5,7 +5,7 @@ Defines a vector in 2D space using `double`-typed magnitude and direction variab
 The magnitude of the vector.
 
 #### `degrees` - `double`
-The direction of the vector, given in degrees from the +x axis.
+The direction of the vector, given in degrees clockwise from the +x axis.
 
 
 ## Functions
