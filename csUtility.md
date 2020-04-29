@@ -13,5 +13,5 @@ Note: Nothing appears to be wrong with this function, but usage isn't advised. I
 #### `removeNewline(char* stuff, char replacement, int maxLength)` - `char*`
 Replaces newline characters with `replacement`, spitting out a string of at most `maxLength`.
 
-#### `getDistance(int x1, int y1, int x2, int y2)` - `int`
-Does the Pythagorean Formula or Distance Formula calculation between two integer points, rounded down to an integer. Not sure why that is. Hopefully I'll remember to fix this. If I have, this is outdated.
+#### `getDistance(double x1, double y1, double x2, double y2)` - `double`
+Does the Pythagorean Formula or Distance Formula calculation between two points.
