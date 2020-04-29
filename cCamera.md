@@ -8,7 +8,7 @@ Uses a [[cDoubleRect]] to define the x/y position of the camera, as well as its 
 A multiplicative zoom value (just like how a camera works in real life)
 
 #### `degrees` - `double`
-A rotation value in degrees.
+The rotation value of the camera, in degrees clockwise from the +x axis.
 
 ## Functions
 #### `initCCamera(cCamera* camera, cDoubleRect rect, double zoom, double degrees)` - `void`
