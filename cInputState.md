@@ -7,7 +7,7 @@ An array of unsigned 8-bit integers that hold the state of all keys on the keybo
 
 ### click
 `SDL_MouseButtonEvent`
-Holds the latest SDL mouse click event. See the {{SDL Documentation|https://wiki.libsdl.org/SDL_MouseButtonEvent}} for more information.
+Holds the latest SDL mouse click event. See the [SDL Documentation](https://wiki.libsdl.org/SDL_MouseButtonEvent) for more information.
 
 ### isClick
 `bool`  
