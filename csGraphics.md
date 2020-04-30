@@ -10,6 +10,7 @@ CoSprite's Graphics handling. Also for the most part, the "central" hub of the e
 * [[cText]]
 * [[cCamera]]
 * [[cResource]]
+* [[cScene]]
 
 ## Important Functions
 ### initCoSprite
@@ -20,3 +21,43 @@ Adds a window icon, names the window, sets the window width, sets the height, se
 ### closeCoSprite
 `void closeCoSprite()`  
 Closes CoSprite. Do this once when you're about to exit your program, or are otherwise done with CoSprite, and nowhere else. It also closes SDL and all its extensions loaded by CoSprite (TTF, Image, and Mixer).
+
+### openCWindow
+`int openCWindow(SDL_Window* windowPtr, char* windowName, int windowWidth, int windowHeight)`  
+
+
+### closeCWindow
+`void closeCWindow(int windowPos)`  
+
+
+### loadIMG
+`bool loadIMG(char* imgPath, SDL_Texture** dest)`  
+Passing in a string for the path and a de-referenced `SDL_Texture*` fills in that texture with the image from the path.
+
+### loadTTFont
+`bool loadTTFont(char* filePath, TTF_Font** dest, int sizeInPts)`  
+Pass in a string for the path, a de-referenced `TTF_Font*`, and the size of the font (pixel height / 2): the function loads the font in.
+
+### loadTextTexture
+`int* loadTextTexture(char* text, SDL_Texture** dest, int maxW, SDL_Color color, bool isBlended)`  
+Used internally by [[cText]] to convert a string to a texture. Pass in the text, de-referenced destination `SDL_Texture*`, max desired width, text color, and the `isBlended` flag to convert a string. The `isBlended` flag should always be set to true for wrapped, smooth text.
+
+### createFile
+`int createFile(char* filePath)`  
+Creates an empty file with the given filepath. If already exists, overwrites it.
+
+### checkFile
+`int checkFile(char* filePath)`  
+Checks the amount of lines a given file has.
+
+### appendLine
+`int appendLine(char* filePath, char* stuff, bool addNewline)`  
+Appends a string to the end of a file.
+
+### replaceLine
+`int replaceLine(char* filePath, int lineNum, char* stuff, int maxLength, bool addNewline)`  
+Replaces a line in a file with the given string.
+
+### readLine
+`char* readLine(char* filePath, int lineNum, int maxLength, char** output)`  
+Gets a line from a file, and copies it into `*output`. No `free()`ing required.
