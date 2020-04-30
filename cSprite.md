@@ -60,7 +60,7 @@ Destroys a given `cSprite`, de-allocating all the memory associated with it. Thi
 
 ### drawCSprite
 `void drawCSprite(cSprite sprite, cCamera camera, bool update, bool fixedOverride)`  
-Draws a given `cSprite` with a camera. Pass true to `update` if you want the changes to be shown, or in other words, if you want the `SDL_Renderer` to be presented. Pass true to `fixedOverride` if you want to override the `fixed` flag in the `cSprite` itself and make it un-fixed.
+Draws a given `cSprite` with a camera. Pass true to `update` if you want the changes to be shown, or in other words, if you want the `SDL_Renderer` to be presented. Pass true to `fixedOverride` if you want to override the `fixed` flag in the `cSprite` itself and make it un-fixed. This is used internally by `drawC2DModel()` to pass in `c2DModel.fixed`.
 
 ### checkCSpriteCollision
 `cDoubleVector checkCSpriteCollision(cSprite sprite1, cSprite sprite2)`  
