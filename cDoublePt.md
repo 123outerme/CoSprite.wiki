@@ -9,5 +9,6 @@ The y-position of the point.
 
 ## Functions
 
-#### `rotatePoint(cDoublePt pt, cDoublePt center, double degrees)` - `cDoublePt`
+#### rotatePoint
+`cDoublePt rotatePoint(cDoublePt pt, cDoublePt center, double degrees)`  
 Returns a point rotated `degrees` degrees around a circle with center `center`. Pretty self-explanatory.
