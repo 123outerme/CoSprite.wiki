@@ -1,7 +1,7 @@
 CoSprite's input handling lives here. Helper functions and structs help you gather key inputs, set customizable keys, and get text input easily. Also, like most CoSprite header files, defines the `bool` type, `boolToString()`, and `NULL`.
 
 ## Structs
-* [[cKey]]
+* [[cInputState]]
 
 ## Global Variables
 ### MAX_KEYMAPS
@@ -16,7 +16,7 @@ As well, `KEY_CUSTOM(x)` with x = {1 through 15} gives `keymaps[x+5]`.
 ## Methods
 ### cGetInputState
 `cInputState cGetInputState(bool useMouse)`  
-See [[cKey|cKey#cGetInputState]].
+See [[cInputState|cInputState#cGetInputState]].
 
 ### getKey
 `SDL_Keycode getKey(bool useMouse)`  
