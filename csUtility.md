@@ -17,5 +17,6 @@ Note: Nothing appears to be wrong with this function, but usage isn't advised. I
 `char* removeNewline(char* stuff, char replacement, int maxLength)`
 Replaces newline characters with `replacement`, spitting out a string of at most `maxLength`. Returns the same `char*` as inputted in `stuff`. Both your original string and the output will be the correct modified string.
 
-#### `getDistance(double x1, double y1, double x2, double y2)` - `double`
+#### getDistance
+`double getDistance(double x1, double y1, double x2, double y2)`  
 Does the Pythagorean Formula or Distance Formula calculation between two points.
