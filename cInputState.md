@@ -16,3 +16,8 @@ A flag to signal if there was a click input collected. If `true`, `click` is fil
 ### quitInput
 `bool`
 A flag to signal if the input given was quit-like; In particular, if an `SDL_QUIT` event type is triggered (the window close button is clicked, the task is ended somehow, etc). For each time you read a `cInputState`, it is best practice to only continue the current loop/game state if the user isn't trying to quit.
+
+## Functions
+### cGetInputState
+`cInputState cGetInputState(bool useMouse)`  
+Gets the current input state this frame/input window and returns a cInputState. If `useMouse` is true, mouse click events will be collected.
