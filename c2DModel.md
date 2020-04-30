@@ -4,7 +4,7 @@ In this way, each sprite's scale, flipping, rotation, and fixed status is also c
 ## Members
 ### sprites
 `cSprite*`  
-
+An array of sprites, in no particular order. Draw priority and position is determined by each sprite's data.
 
 ### numSprites
 `int`  
