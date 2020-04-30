@@ -3,44 +3,44 @@ In this way, each sprite's scale, flipping, rotation, and fixed status is also c
 
 ## Members
 ### sprites
-`cSprite* sprites`  
+`cSprite*`  
 
 
 ### numSprites
-`int numSprites`  
+`int`  
 The size of the sprite array `sprites`.
 
 ### rect
-`cDoubleRect rect`  
+`cDoubleRect`  
 The rectangle that stores where the model will be drawn and how wide and tall it is.
 
 ### center
-`cDoublePt center`  
+`cDoublePt`  
 The center point of the model; where it rotates around. Defaults to `{rect.w / 2.0, rect.h / 2.0}`.
 
 ### scale
-`double scale`  
+`double`  
 The multiplicative scaling factor for drawing the model. To resize the sprite by a certain factor, you must just modify this variable.
 
 ### flip
-`SDL_RendererFlip flip`  
+`SDL_RendererFlip`  
 The SDL flipping flag. `SDL_FLIP_HORIZONTAL` for mirroring across the y-axis, `SDL_FLIP_VERTICAL` for mirroring across the x-axis, and `SDL_FLIP_NONE` for no mirroring.
 
 ### degrees
-`double degrees`  
+`double`  
 The rotation value of the model, in degrees clockwise from the +x axis.
 
 
 ### renderLayer
-`int renderLayer`  
+`int`  
 Defines which layer the model is rendered on. 0 -> Not rendered. 1 -> rendered last, 2 -> rendered after 1, etc. until the last layer `renderLayers` -> rendered first. `renderLayers` is defined when running [[initCoSprite()|csGraphics#initCoSprite]], and defaults to 5.
 
 ### fixed
-`bool fixed`  
+`bool`  
 If true, the model won't be affected by the camera. It's useful in creating a HUD, or letting something important stick to the screen without camera rotation, panning, zoom, or scaling coming into play.
 
 ### subclass
-`void* subclass`  
+`void*`  
 Not used internally; this can be a pointer to any data or struct you wish to give it.
 
 ## Functions
