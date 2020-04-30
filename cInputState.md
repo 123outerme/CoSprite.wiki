@@ -6,7 +6,7 @@ A struct to hold a complex input state. Can hold every key pressed on the keyboa
 An array of unsigned 8-bit integers that hold the state of all keys on the keyboard. Interface with this using SDL_SCANCODE defines; to get a boolean value determining if a key is pressed or not, use the following: `keyStates[SDL_SCANCODE_<key>]`. Gives `1` if pressed, `0` if unpressed.
 
 ### click
-`SDL_MouseButtonEvent`
+`SDL_MouseButtonEvent`  
 Holds the latest SDL mouse click event. See the [SDL Documentation](https://wiki.libsdl.org/SDL_MouseButtonEvent) for more information.
 
 ### isClick
