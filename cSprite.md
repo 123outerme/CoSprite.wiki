@@ -29,7 +29,7 @@ The SDL sprite flipping flag. `SDL_FLIP_HORIZONTAL` for mirroring across the y-a
 The rotation value of the sprite, in degrees clockwise from the +x axis.
 
 #### `renderLayer` - `int`
-Defines which layer the sprite is rendered on. 0 -> Not rendered. 1 -> rendered last, 2 -> rendered after 1, etc. until the last layer `renderLayers` -> rendered first. `renderLayers` is defined when running [[initCoSprite()|csGraphics]], and defaults to 5.
+Defines which layer the sprite is rendered on. 0 -> Not rendered. 1 -> rendered last, 2 -> rendered after 1, etc. until the last layer `renderLayers` -> rendered first. `renderLayers` is defined when running [[initCoSprite()|csGraphics#initCoSprite]], and defaults to 5.
 
 #### `fixed` - `bool`
 If true, the sprite won't be affected by the camera. It's useful in creating a HUD, or letting something important stick to the screen without camera rotation, panning, zoom, or scaling coming into play.
