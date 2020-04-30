@@ -56,11 +56,11 @@ Initializes a sprite given a filled-in `SDL_Texture*`, optional filepath, option
 
 ### destroyCSprite
 `void destroyCSprite(cSprite* sprite)`  
-Destroys a given cSprite, de-allocating all the memory associated with it. This must be done individually if the sprite is not both in a [[cScene]] and de-allocated by destroying that cScene.
+Destroys a given `cSprite`, de-allocating all the memory associated with it. This must be done individually if the sprite is not both in a [[cScene]] and de-allocated by destroying that cScene.
 
 ### drawCSprite
 `void drawCSprite(cSprite sprite, cCamera camera, bool update, bool fixedOverride)`  
-Draws a given cSprite with a camera. Pass true to `update` if you want the changes to be shown, or in other words, if you want the `SDL_Renderer` to be presented. Pass true to `fixedOverride` if you want to override the `fixed` flag in the cSprite itself and make it un-fixed.
+Draws a given `cSprite` with a camera. Pass true to `update` if you want the changes to be shown, or in other words, if you want the `SDL_Renderer` to be presented. Pass true to `fixedOverride` if you want to override the `fixed` flag in the `cSprite` itself and make it un-fixed.
 
 ### checkCSpriteCollision
 `cDoubleVector checkCSpriteCollision(cSprite sprite1, cSprite sprite2)`  
