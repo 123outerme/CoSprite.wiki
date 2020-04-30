@@ -31,7 +31,7 @@ The multiplicative scaling factor for drawing the sprite. To resize the sprite b
 
 ### flip
 `SDL_RenderFlip`  
-The SDL sprite flipping flag. `SDL_FLIP_HORIZONTAL` for mirroring across the y-axis, `SDL_FLIP_VERTICAL` for mirroring across the x-axis, and `SDL_FLIP_NONE` for no mirroring.
+The SDL flipping flag. `SDL_FLIP_HORIZONTAL` for mirroring across the y-axis, `SDL_FLIP_VERTICAL` for mirroring across the x-axis, and `SDL_FLIP_NONE` for no mirroring.
 
 ### degrees
 `double`  
@@ -60,7 +60,7 @@ Destroys a given cSprite, de-allocating all the memory associated with it. This 
 
 ### drawCSprite
 `void drawCSprite(cSprite sprite, cCamera camera, bool update, bool fixedOverride)`  
-Draws a given cSprite with a camera. Pass true to `update` if you want the changes to be shown, or in other words the `SDL_Renderer` to be presented. Pass true to `fixedOverride` if you want to override the `fixed` flag in the cSprite itself and make it un-fixed.
+Draws a given cSprite with a camera. Pass true to `update` if you want the changes to be shown, or in other words, if you want the `SDL_Renderer` to be presented. Pass true to `fixedOverride` if you want to override the `fixed` flag in the cSprite itself and make it un-fixed.
 
 ### checkCSpriteCollision
 `cDoubleVector checkCSpriteCollision(cSprite sprite1, cSprite sprite2)`  
