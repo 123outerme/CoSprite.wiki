@@ -61,7 +61,7 @@ Takes in a file exported through `exportC2DModel` and writes it to the provided 
 Prints out the data representing a `c2DModel` to the filepath provided. The data is printed in array format, in the order of each member.
 
 ### sortCSpritesInModel
-`void sortCSpritesInModel(c2DModel* model)`
+`void sortCSpritesInModel(c2DModel* model)`  
 Runs a sort function (currently Insertion) on the sprites in the model, sorting by `renderLayer` from high to low. Automatically done in the [[importC2DModel|c2DModel#importC2DModel]] and [[initC2DModel|c2DModel#initC2DModel]] functions to optimize draw speeds.
 
 ### drawC2DModel
