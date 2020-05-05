@@ -60,6 +60,10 @@ Takes in a file exported through `exportC2DModel` and writes it to the provided 
 `void exportC2DModel(c2DModel* model, char* filepath)`  
 Prints out the data representing a `c2DModel` to the filepath provided. The data is printed in array format, in the order of each member.
 
+### sortCSpritesInModel
+`void sortCSpritesInModel(c2DModel* model)`
+Runs a sort function (currently Insertion) on the sprites in the model, sorting by `renderLayer` from high to low. Automatically done in the [[importC2DModel|c2DModel#importC2DModel]] and [[initC2DModel|c2DModel#initC2DModel]] functions to optimize draw speeds.
+
 ### drawC2DModel
 `void drawC2DModel(c2DModel model, cCamera camera, bool update)`  
 Draws a `c2DModel` with the given camera. Pass true to `update` if you want the changes to be shown, or in other words, if you want the `SDL_Renderer` to be presented.
