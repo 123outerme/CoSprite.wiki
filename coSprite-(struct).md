@@ -2,12 +2,8 @@ The struct that holds specific details about the initialized CoSprite system. Th
 
 ## Members
 ### windows
-`SDL_Window** windows`  
-The array of `SDLWindow*`s that are currently open.
-
-### windowsOpen
-`int windowsOpen`  
-The length of `windows`.
+`SDL_Window* window`  
+The `SDL_Window*` that is currently open.
 
 ### mainRenderer
 `SDL_Renderer* mainRenderer`  
