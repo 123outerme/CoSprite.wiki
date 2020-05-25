@@ -83,5 +83,5 @@ Removes a resource from a `cScene`. If `resource` is not NULL, it will be used i
 Destroys a `cScene`, clearing all of the memory of all of the sprites, models, texts, and resources. 
 
 ### drawCScene
-`void drawCScene(cScene* scenePtr, bool clearScreen, bool redraw)`  
-Draws a `cScene`. If `clearScreen` is set to true, the screen is cleared before drawing. Otherwise, it isn't cleared, allowing render draws to happen before this is called. If `redraw` is set to true, the renderer will be displayed to the screen, and everything will be presented on the screen. Otherwise, the screen remains what it was previously, allowing render draws to happen after this is called.
+`void drawCScene(cScene* scenePtr, bool clearScreen, bool redraw, int* fps)`  
+Draws a `cScene`. If `clearScreen` is set to true, the screen is cleared before drawing. Otherwise, it isn't cleared, allowing render draws to happen before this is called. If `redraw` is set to true, the renderer will be displayed to the screen, and everything will be presented on the screen. Otherwise, the screen remains what it was previously, allowing render draws to happen after this is called. If `fps` is a pointer to an `int`, then the amount of frames/second (rounded down) in a loop containing a `drawCScene()` call will be stored in the `int` pointed to. If `fps` is NULL, then the calculation and storage is skipped.
