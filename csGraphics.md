@@ -22,14 +22,6 @@ Adds a window icon, names the window, sets the window width, sets the height, se
 `void closeCoSprite()`  
 Closes CoSprite. Do this once when you're about to exit your program, or are otherwise done with CoSprite, and nowhere else. It also closes SDL and all its extensions loaded by CoSprite (TTF, Image, and Mixer).
 
-### openCWindow
-`int openCWindow(SDL_Window* windowPtr, char* windowName, int windowWidth, int windowHeight)`  
-
-
-### closeCWindow
-`void closeCWindow(int windowPos)`  
-
-
 ### loadIMG
 `bool loadIMG(char* imgPath, SDL_Texture** dest)`  
 Passing in a string for the path and a de-referenced `SDL_Texture*` fills in that texture with the image from the path.
