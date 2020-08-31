@@ -11,6 +11,7 @@ CoSprite's Graphics handling. Also for the most part, the "central" hub of the e
 * [[cCamera]]
 * [[cResource]]
 * [[cScene]]
+* [[cLogger]]
 
 ## Important Functions
 ### initCoSprite
