@@ -9,6 +9,14 @@ An array of unsigned 8-bit integers that hold the state of all keys on the keybo
 `SDL_MouseButtonEvent`  
 Holds the latest SDL mouse click event. See the [SDL Documentation](https://wiki.libsdl.org/SDL_MouseButtonEvent) for more information.
 
+### motion
+`SDL_MouseMotionEvent`
+Holds the latest SDL mouse motion event. See the [SDL Documentation](https://wiki.libsdl.org/SDL_MouseMotionEvent) for more information.
+
+### keysym
+`SDL_Keysym`
+Holds the latest SDL keyboard information, in a different manner than the raw inputs from `keyStates`. See the [SDL Documentation](https://wiki.libsdl.org/SDL_Keysym) for more information.
+
 ### isClick
 `bool`  
 A flag to signal if there was a click input collected. If `true`, `click` is filled with a valid click input. If `false`, `click` should be ignored and not read to determine inputs.
