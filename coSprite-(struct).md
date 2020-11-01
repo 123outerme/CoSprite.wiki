@@ -29,14 +29,6 @@ The color that is to interpreted as transparent.
 `bool canDrawText`  
 If true, SDL_TTF has properly initialized and you are able to render and draw text.
 
-### soundVolume
-`int soundVolume`  
-The sound effect volume; is not used internally (as of last written). Feel free to use as you see fit.
-
-### musicVolume
-`int musicVolume`  
-The music volume; is not used internally (as of last written). Feel free to use as you see fit.
-
 ### renderLayers
 `int renderLayers`  
 The amount of layers that are allocated for any [[cScene]] or [[c2DModel]] drawing operation.
