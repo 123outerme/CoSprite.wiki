@@ -4,9 +4,12 @@ CoSprite is a 2D game engine using SDL2 to deliver an organized mapping to game 
 
 You can easily combine all of these parts together into the Scene struct. The Scene struct collects sprites, models, text, other resources, and a camera into one box, and renders it all with drawing priority.
 
+As well, there is keyboard/mouse input gathering, curl HTTP support, JSON-like data structures, and audio playback.
+
 ## Source/Header Files
 * [[csGraphics]]
 * [[csInput]]
 * [[csUtility]]
 * [[csCurl]]
 * [[csMap]]
+* [[csAudio]]
