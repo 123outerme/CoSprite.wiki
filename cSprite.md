@@ -45,14 +45,18 @@ Defines which layer the sprite is rendered on. 0 -> Not rendered. 1 -> rendered 
 `bool`  
 If true, the sprite won't be affected by the camera. It's useful in creating a HUD, or letting something important stick to the screen without camera rotation, panning, zoom, or scaling coming into play.
 
+### global
+`bool`
+If true, the sprite won't be freed by calls to `destroyCScene()`. This is useful for sprites defined globally such as UI elements. Because it is not freed by `destroyCScene()`, however, you must manually destroy it using `destroyCSprite()`.
+
 ### subclass
 `void*`  
 Not used internally; this can be a pointer to any data or struct you wish to give it.
 
 ## Functions
 ### initCSprite
-`void initCSprite(cSprite* sprite, SDL_Texture* texture, char* textureFilepath, int id, cDoubleRect drawRect, cDoubleRect srcClipRect, cDoublePt* center, double scale, SDL_RendererFlip flip, double degrees, bool fixed, void* subclass, int drawPriority)`  
-Initializes a sprite given a filled-in `SDL_Texture*`, optional filepath, optional ID, draw rectangle, source clipping rectangle, optional center point (pass NULL for default value), scale (1.0 for "normal"), SDL flip, rotation, fixed flag, optional subclass, and the draw priority.
+`void initCSprite(cSprite* sprite, SDL_Texture* texture, char* textureFilepath, int id, cDoubleRect drawRect, cDoubleRect srcClipRect, cDoublePt* center, double scale, SDL_RendererFlip flip, double degrees, bool fixed, bool global, void* subclass, int drawPriority)`  
+Initializes a sprite given a filled-in `SDL_Texture*`, optional filepath, optional ID, draw rectangle, source clipping rectangle, optional center point (pass NULL for default value), scale (1.0 for "normal"), SDL flip, rotation, fixed and global flags, optional subclass, and the draw priority.
 
 ### destroyCSprite
 `void destroyCSprite(cSprite* sprite)`  
