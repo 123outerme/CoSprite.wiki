@@ -7,7 +7,7 @@ Holds a pointer to whatever struct or datatype you want, casted into `void*`. Th
 
 ### drawingRoutine
 `void (*drawingRoutine)(void*, cCamera)`  
-The function pointer to your custom draw routine. The subclass what is passed into the function through the `void*` argument (i.e. when called, it is called as such: `yourCResource->drawingRoutine(yourCResource->subclass, camera);`
+The function pointer to your custom draw routine. The subclass what is passed into the function through the `void*` argument (i.e. when called, it is called as such: `yourCResource->drawingRoutine(yourCResource->subclass, camera);`)  
 Note that of course you must cast the `void*` argument back to whatever struct or datatype your subclass initially was.
 
 ### cleanupRoutine
