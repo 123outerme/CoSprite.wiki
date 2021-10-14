@@ -10,11 +10,11 @@ An array of unsigned 8-bit integers that hold the state of all keys on the keybo
 Holds the latest SDL mouse click event. See the [SDL Documentation](https://wiki.libsdl.org/SDL_MouseButtonEvent) for more information.
 
 ### motion
-`SDL_MouseMotionEvent`
+`SDL_MouseMotionEvent`  
 Holds the latest SDL mouse motion event. See the [SDL Documentation](https://wiki.libsdl.org/SDL_MouseMotionEvent) for more information.
 
 ### keysym
-`SDL_Keysym`
+`SDL_Keysym`  
 Holds the latest SDL keyboard information, in a different manner than the raw inputs from `keyStates`. See the [SDL Documentation](https://wiki.libsdl.org/SDL_Keysym) for more information.
 
 ### isClick
@@ -22,7 +22,7 @@ Holds the latest SDL keyboard information, in a different manner than the raw in
 A flag to signal if there was a click input collected. If `true`, `click` is filled with a valid click input. If `false`, `click` should be ignored and not read to determine inputs.
 
 ### quitInput
-`bool`
+`bool`  
 A flag to signal if the input given was quit-like; In particular, if an `SDL_QUIT` event type is triggered (the window close button is clicked, the task is ended somehow, etc). For each time you read a `cInputState`, it is best practice to only continue the current loop/game state if the user isn't trying to quit.
 
 ## Functions
