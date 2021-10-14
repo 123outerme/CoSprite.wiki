@@ -8,7 +8,7 @@ CoSprite's input handling lives here. Helper functions and structs help you gath
 A constant variable with the value of 21; the size of `keymaps`.
 
 ### keymaps
-`SDL_Scancode keymaps[MAX_KEYMAPS]`
+`SDL_Scancode keymaps[MAX_KEYMAPS]`  
 Easy customizable keymaps. Several defines make common keys easy to program with.
 `KEY_UP -> keymaps[0]`, `KEY_DOWN -> keymaps[1]`, `KEY_LEFT -> keymaps[2]`, `KEY_RIGHT -> keymaps[3]`, `KEY_CONFIRM -> keymaps[4]`, `KEY_BACK -> keymaps[5]`.
 As well, `KEY_CUSTOM(x)` with x = {1 through 15} gives `keymaps[x+5]`.
